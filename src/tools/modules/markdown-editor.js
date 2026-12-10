@@ -28,7 +28,7 @@ def hello():
 | JSON Formatter | Developer | Never |
 | Image Converter | Files | Never |
 
-[Silver Dev Studio](https://silverdev.studio)
+[Silver Dynamic Studios](https://silverdev.studio)
 `;
 
 export default function mount(root) {

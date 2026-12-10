@@ -29,7 +29,7 @@ export function renderHome(root, opts = {}) {
   root.innerHTML = `
     <section class="hero">
       <div class="hero-main">
-        <div class="kicker">Silver Dev Studio <span aria-hidden="true">/</span> SDS Toolkit</div>
+        <div class="kicker">Silver Dynamic Studios <span aria-hidden="true">/</span> SDS Toolkit</div>
         <h1>Small, honest tools that <em>run in your browser.</em></h1>
         <p class="lede">${totalTools} free utilities for developers and makers — encoding, conversion, image editing, CSS generation and text cleanup. Everything executes locally, so your data never leaves the tab.</p>
         <div class="hero-actions">
@@ -40,7 +40,7 @@ export function renderHome(root, opts = {}) {
       <aside class="hero-side">
         ${[["Locally run", "100%"], ["Tools", String(totalTools)], ["Uploads", "0"], ["Servers", "0"]]
           .map(([l, v]) => `<div class="rowline"><span>${l}</span><b>${v}</b></div>`).join("")}
-        <div class="seal-wrap"><div class="seal" title="Silver Dev Studio">S</div></div>
+        <div class="seal-wrap"><div class="seal" title="Silver Dynamic Studios">S</div></div>
       </aside>
     </section>
 
@@ -55,7 +55,7 @@ export function renderHome(root, opts = {}) {
       <div class="about-col">
         <span class="mono-label dim">What is SDS Toolkit?</span>
         <h2>One slipcase of focused workbenches.</h2>
-        <p class="about-lede">SDS Toolkit is Silver Dev Studio’s collection of free, privacy-friendly web apps. Choose a workbench, get the output, move on.</p>
+        <p class="about-lede">SDS Toolkit is Silver Dynamic Studios’ collection of free, privacy-friendly web apps. Choose a workbench, get the output, move on.</p>
       </div>
       <div class="about-features">
         ${FEATURES.map(([t, d], i) => `
